@@ -3,15 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Meta Driver — Exclusão de Conta e Dados</title>
+  <title>Meta Driver — Exclusão de Dados Locais</title>
   <style>
     :root {
       --bg: #09090e;
       --surface: #12131c;
       --border: #26293a;
-      --brand-light: #a78bfa;
       --emerald: #10e59d;
-      --coral: #ff5c8a;
       --sky: #22d3ee;
       --text: #f4f5f9;
       --muted: #a4a8bc;
@@ -20,7 +18,7 @@
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
-      background: radial-gradient(circle at top center, rgba(255, 92, 138, 0.12), transparent 45%), var(--bg);
+      background: var(--bg);
       color: var(--text);
       line-height: 1.6;
       padding: 24px 16px 64px;
@@ -34,12 +32,12 @@
       margin-bottom: 14px;
     }
     h1 { font-size: 22px; margin: 0 0 8px; }
-    h2 { font-size: 16px; margin: 0 0 8px; color: var(--coral); }
+    h2 { font-size: 16px; margin: 0 0 8px; color: var(--emerald); }
     p, li { color: var(--muted); font-size: 14.5px; margin: 0 0 10px; }
     strong { color: var(--text); }
     a { color: var(--sky); text-decoration: none; }
     a:hover { text-decoration: underline; }
-    ol, ul { padding-left: 20px; }
+    ol { padding-left: 20px; }
   </style>
 </head>
 <body>
@@ -47,44 +45,22 @@
     <p><a href="./index.html">&larr; Voltar para Termos de Uso e Política de Privacidade</a></p>
 
     <section class="card">
-      <h1>Exclusão de Conta e Dados — Meta Driver</h1>
+      <h1>Exclusão de Dados — Meta Driver (100% Offline)</h1>
       <p>
-        Você pode solicitar ou realizar a exclusão permanente da sua conta do <strong>Meta Driver</strong>
-        e de todos os dados associados (backup na nuvem e dados locais) a qualquer momento.
+        O aplicativo <strong>Meta Driver</strong> funciona 100% offline, sem criação de conta ou armazenamento em
+        nuvem. Todos os seus dados ficam salvos exclusivamente na memória interna do seu aparelho Android.
       </p>
     </section>
 
     <section class="card">
-      <h2>Opção 1 — Exclusão imediata dentro do aplicativo (Recomendado)</h2>
+      <h2>Como apagar seus dados</h2>
       <ol>
-        <li>Abra o aplicativo <strong>Meta Driver</strong> no seu celular Android.</li>
-        <li>Toque no ícone de <strong>Conta / Nuvem</strong> no canto superior direito (ou acesse a aba <strong>Plano</strong> e toque no cartão da sua conta).</li>
-        <li>Toque em <strong>"Excluir minha conta e todos os dados"</strong> e confirme a ação.</li>
+        <li>Para apagar os registros de um mês específico, abra a aba <strong>Plano</strong> e toque em <strong>"Limpar mês"</strong>.</li>
+        <li>Para apagar todos os dados armazenados pelo aplicativo, acesse as <strong>Configurações do Android &gt; Apps &gt; Meta Driver &gt; Armazenamento &gt; Limpar dados</strong> ou desinstale o aplicativo.</li>
       </ol>
       <p>
-        A exclusão é imediata e irreversível.
-      </p>
-    </section>
-
-    <section class="card">
-      <h2>Opção 2 — Solicitação por e-mail (caso já tenha desinstalado o app)</h2>
-      <p>
-        Envie um e-mail para <strong><a href="mailto:lucas.ramos.moreira@gmail.com">lucas.ramos.moreira@gmail.com</a></strong>
-        com o assunto <em>"Exclusão de conta — Meta Driver"</em> utilizando o mesmo endereço de e-mail cadastrado
-        no aplicativo. Sua solicitação será atendida em até <strong>7 dias úteis</strong>.
-      </p>
-    </section>
-
-    <section class="card">
-      <h2>Quais dados são excluídos?</h2>
-      <ul>
-        <li>Sua conta de autenticação no <strong>Firebase Authentication</strong> (e-mail, nome e UID);</li>
-        <li>Todo o backup financeiro armazenado no <strong>Firebase Cloud Firestore</strong> (despesas, ganhos diários, metas e reservas);</li>
-        <li>Todos os registros locais salvos no aparelho (quando feita pelo app).</li>
-      </ul>
-      <p>
-        <strong>Período de retenção:</strong> nenhum dado pessoal ou financeiro da sua conta é retido após a
-        conclusão da exclusão.
+        Em caso de dúvidas, entre em contato pelo e-mail:
+        <strong><a href="mailto:lucas.ramos.moreira@gmail.com">lucas.ramos.moreira@gmail.com</a></strong>
       </p>
     </section>
   </div>
