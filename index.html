@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meta Driver — Termos de Uso e Política de Privacidade</title>
+  <style>
+    :root {
+      --bg: #09090e;
+      --surface: #12131c;
+      --surface-high: #1a1c28;
+      --border: #26293a;
+      --brand: #7c6bff;
+      --brand-light: #a78bfa;
+      --emerald: #10e59d;
+      --amber: #ffb020;
+      --coral: #ff5c8a;
+      --sky: #22d3ee;
+      --text: #f4f5f9;
+      --muted: #a4a8bc;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top center, rgba(124, 107, 255, 0.16), transparent 45%), var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 24px 16px 64px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+    .logo {
+      font-size: 32px;
+      font-weight: 900;
+      font-style: italic;
+      letter-spacing: -0.5px;
+      margin: 0;
+    }
+    .logo span {
+      background: linear-gradient(90deg, var(--sky), var(--emerald));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .tagline {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 6px 0 0;
+    }
+    .badge {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(124, 107, 255, 0.15);
+      border: 1px solid rgba(124, 107, 255, 0.45);
+      color: var(--brand-light);
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: 22px;
+      margin: 0 0 8px;
+    }
+    h2 {
+      font-size: 16px;
+      margin: 0 0 8px;
+      color: var(--emerald);
+    }
+    p, li {
+      color: var(--muted);
+      font-size: 14.5px;
+      margin: 0 0 10px;
+    }
+    p:last-child, ul:last-child { margin-bottom: 0; }
+    ul { padding-left: 20px; margin: 6px 0 10px; }
+    strong { color: var(--text); }
+    a { color: var(--sky); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .cta-box {
+      background: rgba(255, 92, 138, 0.08);
+      border: 1px solid rgba(255, 92, 138, 0.35);
+      border-radius: 14px;
+      padding: 16px;
+      margin-top: 10px;
+    }
+    footer {
+      text-align: center;
+      margin-top: 32px;
+      color: var(--muted);
+      font-size: 12.5px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <p class="logo">Meta <span>Driver</span></p>
+      <p class="tagline">Planeje. Controle. Conquiste. — Painel financeiro para motoristas de aplicativos</p>
+      <span class="badge">Versão 1.0 • Atualizado em Novembro de 2026</span>
+    </header>
+
+    <section class="card">
+      <h1>Termos de Uso e Política de Privacidade</h1>
+      <p>
+        Esta página explica de forma transparente quais dados o aplicativo <strong>Meta Driver</strong>
+        (pacote Android <code>com.metadriver.meta_driver</code>) acessa, por que precisa deles, como são
+        armazenados e quais são os seus direitos conforme a <strong>LGPD (Lei nº 13.709/2018)</strong> e as
+        políticas da Google Play.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>1. Conta Google e Autenticação (Opcional)</h2>
+      <p>
+        O uso de conta é <strong>opcional</strong>. Caso você escolha <strong>Entrar com Google</strong> ou
+        criar conta com <strong>e-mail e senha</strong>, coletamos apenas:
+      </p>
+      <ul>
+        <li>Nome de exibição (quando fornecido pela conta Google);</li>
+        <li>Endereço de e-mail;</li>
+        <li>Identificador único de autenticação (UID) gerado pelo <strong>Firebase Authentication</strong>.</li>
+      </ul>
+      <p>
+        <strong>Por quê:</strong> para identificar sua conta com segurança e vincular seus backups na nuvem.
+        O Meta Driver <strong>nunca</strong> acessa sua senha do Google, seus arquivos do Google Drive,
+        e-mails do Gmail, contatos ou localização.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>2. Backup na Nuvem (Firebase Cloud Firestore)</h2>
+      <p>
+        Para usuários conectados em uma conta, os registros financeiros inseridos no aplicativo (despesas do mês,
+        ganhos diários, custos operacionais, metas e reservas) são sincronizados com criptografia em trânsito
+        (<strong>HTTPS/TLS</strong>) no banco de dados seguro <strong>Firebase Cloud Firestore</strong>, em um
+        documento restrito exclusivamente ao seu UID.
+      </p>
+      <p>
+        <strong>Por quê:</strong> para que você possa restaurar automaticamente seus dados ao trocar, formatar
+        ou perder o celular.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>3. Modo sem Conta (Armazenamento Local)</h2>
+      <p>
+        Ao escolher <strong>Continuar sem conta</strong>, nenhum dado financeiro é enviado para servidores
+        externos. Todas as informações ficam armazenadas exclusivamente na memória privada local do seu aparelho.
+      </p>
+      <p>
+        <strong>Importante:</strong> nesse modo não há backup automático na nuvem. Se você desinstalar o
+        aplicativo, limpar os dados do app ou trocar de aparelho, os lançamentos locais serão perdidos.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>4. Compartilhamento de Resumo em Texto</h2>
+      <p>
+        O aplicativo oferece a opção de gerar um <strong>resumo mensal em texto</strong> para você copiar ou
+        compartilhar manualmente (por exemplo, no WhatsApp ou e-mail) usando a tela nativa de compartilhamento
+        do Android. Esse compartilhamento só ocorre quando você aciona o botão manualmente.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>5. Anúncios (Google AdMob)</h2>
+      <p>
+        O Meta Driver é distribuído gratuitamente e mantido por anúncios fornecidos pelo
+        <strong>Google AdMob</strong>. O SDK do Google Mobile Ads pode coletar e utilizar o
+        <strong>ID de publicidade do Android</strong>, informações técnicas do dispositivo, endereço IP aproximado
+        e dados de interação com anúncios para exibição, medição de desempenho e prevenção a fraudes, conforme a
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a>.
+      </p>
+      <p>
+        Você pode redefinir ou limitar a personalização de anúncios a qualquer momento nas configurações do seu
+        aparelho Android (<em>Configurações &gt; Google &gt; Anúncios</em>).
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>6. Exclusão de Conta e Seus Direitos (LGPD)</h2>
+      <p>
+        Você tem direito de acessar, corrigir ou excluir permanentemente seus dados a qualquer momento:
+      </p>
+      <ul>
+        <li><strong>Diretamente no aplicativo:</strong> toque no ícone de <strong>Conta</strong> no topo ou na aba <strong>Plano</strong> e selecione <em>"Excluir minha conta e todos os dados"</em>.</li>
+        <li><strong>Pela web / e-mail:</strong> consulte as instruções completas na nossa página dedicada de exclusão.</li>
+      </ul>
+      <div class="cta-box">
+        <strong>Página de Exclusão de Conta e Dados:</strong><br />
+        <a href="./excluir-conta.html">Acessar instruções para exclusão de conta e dados &rarr;</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>7. Termos de Uso e Responsabilidade Financeira</h2>
+      <p>
+        O Meta Driver é uma ferramenta de organização pessoal e cálculo de metas voltada para motoristas de
+        aplicativos. Os resultados exibidos dependem exclusivamente das informações registradas pelo próprio
+        usuário e não substituem aconselhamento contábil, fiscal ou jurídico.
+      </p>
+      <p>
+        Ao marcar a opção de aceite na tela inicial e utilizar o aplicativo, você concorda com estes Termos de Uso
+        e Política de Privacidade.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>8. Contato</h2>
+      <p>
+        Em caso de dúvidas sobre privacidade, LGPD ou suporte técnico, entre em contato pelo e-mail:
+        <strong><a href="mailto:suporte@metadriver.app">suporte@metadriver.app</a></strong>
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 Meta Driver. Todos os direitos reservados.
+    </footer>
+  </div>
+</body>
+</html>

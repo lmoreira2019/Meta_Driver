@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meta Driver — Exclusão de Conta e Dados</title>
+  <style>
+    :root {
+      --bg: #09090e;
+      --surface: #12131c;
+      --border: #26293a;
+      --brand-light: #a78bfa;
+      --emerald: #10e59d;
+      --coral: #ff5c8a;
+      --sky: #22d3ee;
+      --text: #f4f5f9;
+      --muted: #a4a8bc;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top center, rgba(255, 92, 138, 0.12), transparent 45%), var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 24px 16px 64px;
+    }
+    .container { max-width: 740px; margin: 0 auto; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: 22px; margin: 0 0 8px; }
+    h2 { font-size: 16px; margin: 0 0 8px; color: var(--coral); }
+    p, li { color: var(--muted); font-size: 14.5px; margin: 0 0 10px; }
+    strong { color: var(--text); }
+    a { color: var(--sky); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    ol, ul { padding-left: 20px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <p><a href="./index.html">&larr; Voltar para Termos de Uso e Política de Privacidade</a></p>
+
+    <section class="card">
+      <h1>Exclusão de Conta e Dados — Meta Driver</h1>
+      <p>
+        Você pode solicitar ou realizar a exclusão permanente da sua conta do <strong>Meta Driver</strong>
+        e de todos os dados associados (backup na nuvem e dados locais) a qualquer momento.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Opção 1 — Exclusão imediata dentro do aplicativo (Recomendado)</h2>
+      <ol>
+        <li>Abra o aplicativo <strong>Meta Driver</strong> no seu celular Android.</li>
+        <li>Toque no ícone de <strong>Conta / Nuvem</strong> no canto superior direito (ou acesse a aba <strong>Plano</strong> e toque no cartão da sua conta).</li>
+        <li>Toque em <strong>"Excluir minha conta e todos os dados"</strong> e confirme a ação.</li>
+      </ol>
+      <p>
+        A exclusão é imediata e irreversível.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Opção 2 — Solicitação por e-mail (caso já tenha desinstalado o app)</h2>
+      <p>
+        Envie um e-mail para <strong><a href="mailto:suporte@metadriver.app">suporte@metadriver.app</a></strong>
+        com o assunto <em>"Exclusão de conta — Meta Driver"</em> utilizando o mesmo endereço de e-mail cadastrado
+        no aplicativo. Sua solicitação será atendida em até <strong>7 dias úteis</strong>.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Quais dados são excluídos?</h2>
+      <ul>
+        <li>Sua conta de autenticação no <strong>Firebase Authentication</strong> (e-mail, nome e UID);</li>
+        <li>Todo o backup financeiro armazenado no <strong>Firebase Cloud Firestore</strong> (despesas, ganhos diários, metas e reservas);</li>
+        <li>Todos os registros locais salvos no aparelho (quando feita pelo app).</li>
+      </ul>
+      <p>
+        <strong>Período de retenção:</strong> nenhum dado pessoal ou financeiro da sua conta é retido após a
+        conclusão da exclusão.
+      </p>
+    </section>
+  </div>
+</body>
+</html>
